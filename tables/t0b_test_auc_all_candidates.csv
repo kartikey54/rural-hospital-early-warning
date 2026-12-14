@@ -1,0 +1,17 @@
+kind,features,params,test_auc,locked
+lr,financial,{'C': 0.03},0.8167661723338316,False
+lr,financial,{'C': 0.1},0.8086524621094693,False
+lr,financial,{'C': 0.3},0.803951737446213,False
+lr,financial,{'C': 1.0},0.8030341041008291,False
+lr,financial+trend,{'C': 0.03},0.8145817852642584,False
+lr,financial+trend,{'C': 0.1},0.8068677511019707,False
+lr,financial+trend,{'C': 0.3},0.801259885782311,False
+lr,financial+trend,{'C': 1.0},0.7985642185951435,False
+lr,full,{'C': 0.03},0.8232067756062151,False
+lr,full,{'C': 0.1},0.8191394278050534,False
+lr,full,{'C': 0.3},0.8149595220675557,False
+lr,full,{'C': 1.0},0.812219022482017,True
+lr,"compact (post hoc, not a candidate)",{'C': 0.03},0.8442512941777977,False
+lr,"compact (post hoc, not a candidate)",{'C': 0.1},0.8444716406463879,False
+lr,"compact (post hoc, not a candidate)",{'C': 0.3},0.8430436810642258,False
+lr,"compact (post hoc, not a candidate)",{'C': 1.0},0.8423950421090687,False

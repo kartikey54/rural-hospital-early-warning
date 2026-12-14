@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+data/raw/*
+!data/raw/SOURCES.md
+!data/raw/context/
+data/raw/context/*
+!data/raw/context/medicaid_expansion_kff.csv
+data/clean/
+watchlist/*.csv
+FINDINGS.md
+jrh/
+medrxiv/

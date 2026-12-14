@@ -1,0 +1,18 @@
+{
+ "test_events": {
+  "independent": 67,
+  "pipeline": 67
+ },
+ "test_rows": {
+  "independent": 15714,
+  "pipeline": 15714
+ },
+ "auc_total_margin": {
+  "independent": 0.715,
+  "pipeline": 0.715
+ },
+ "auc_locked_logit": {
+  "independent": 0.812,
+  "pipeline": 0.812
+ }
+}

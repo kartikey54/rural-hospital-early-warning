@@ -1,0 +1,23 @@
+{
+ "watchlist_n": 2165,
+ "tier1_n": 108,
+ "not_scored_n": 2,
+ "watch_origin_counts": {
+  "2025": 2106,
+  "2026": 87,
+  "2024": 48
+ },
+ "train_events": 179,
+ "train_rows": 29692,
+ "top_states_tier12": {
+  "TX": 31,
+  "MS": 16,
+  "OK": 15,
+  "AR": 12,
+  "AL": 12,
+  "LA": 12,
+  "TN": 10,
+  "GA": 9
+ },
+ "tier1_cah_share": 0.3425925925925926
+}

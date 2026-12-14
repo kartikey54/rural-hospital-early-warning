@@ -1,0 +1,22 @@
+{
+ "hcris_report_rows": 92346,
+ "hcris_providers": 7211,
+ "reports_300_400_days_one_per_provider_year": 88818,
+ "rural_acute_hospital_years_in_panel": 34168,
+ "rural_acute_hospitals_in_panel": 2570,
+ "pos_acute_ccns": 9313,
+ "rural_acute_ccns": 4503,
+ "sheps_total": 198,
+ "sheps_since_2010": 155,
+ "sheps_since_2010_matched_ccn": 144,
+ "sheps_2012_on": 147,
+ "sheps_2012_on_matched_ccn": 136,
+ "sheps_2012_on_with_positive_row": 111,
+ "sheps_complete_since_2010": 87,
+ "sheps_converted_since_2010": 68,
+ "reh_total": 61,
+ "reh_matched_ccn": 58,
+ "rows_dropped_report_after_event": 51,
+ "rows_dropped_fy_after_event": 31,
+ "origin_max": 2026
+}

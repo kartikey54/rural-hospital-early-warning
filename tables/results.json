@@ -1,0 +1,135 @@
+{
+ "panel_rows": 31890,
+ "panel_hospitals": 2549,
+ "test_rows": 15714,
+ "test_hospitals": 2373,
+ "test_events": 67,
+ "test_rate": 0.004263713885707013,
+ "train_events_all": 116,
+ "lead_days_median": 304.0,
+ "lead_days_q25": 127.0,
+ "lead_days_q75": 478.0,
+ "events_cah_share": 0.3989071038251366,
+ "all_cah_share": 0.580244590780809,
+ "selected": {
+  "lr": [
+   "full",
+   {
+    "C": 1.0
+   }
+  ],
+  "gb": [
+   "full",
+   {
+    "depth": 2,
+    "n": 100
+   }
+  ],
+  "fdi_proxy": {
+   "C": 0.1
+  },
+  "chartis_proxy": {
+   "C": 0.3
+  },
+  "val_auc": {
+   "lr": 0.855132559302846,
+   "gb": 0.7988705473501302,
+   "fdi_proxy": 0.846671537266672,
+   "chartis_proxy": 0.7813429692230734
+  },
+  "spec_sha256": "8df68f0da01da70a24700e64074735b6a1688fb1b2ad449c531d165259df1f00",
+  "development_events": 95,
+  "validation_events": 44
+ },
+ "best_baseline": "base_total_margin",
+ "auc_diffs": {
+  "lr_full_minus_base_total_margin": [
+   0.0967045994901257,
+   0.016470689365690617,
+   0.1738116813015259,
+   0.01
+  ],
+  "lr_full_minus_fdi_proxy": [
+   -0.021952315183989997,
+   -0.07244002213618109,
+   0.02341803959184607,
+   0.849
+  ],
+  "lr_full_minus_chartis_proxy": [
+   0.07003251652372895,
+   -0.005611342307511288,
+   0.14208234080575638,
+   0.035
+  ],
+  "gb_full_minus_base_total_margin": [
+   0.08813474620621989,
+   0.011398705028163704,
+   0.17082612109732148,
+   0.008
+  ],
+  "gb_full_minus_fdi_proxy": [
+   -0.030522168467895818,
+   -0.08760868960455877,
+   0.024953121220091985,
+   0.851
+  ],
+  "gb_full_minus_chartis_proxy": [
+   0.061462663239823155,
+   -0.0202127227884113,
+   0.14563792593547834,
+   0.067
+  ],
+  "ensemble_minus_base_total_margin": [
+   0.11564091139296627,
+   0.03671570022385942,
+   0.1937088725548724,
+   0.001
+  ],
+  "ensemble_minus_fdi_proxy": [
+   -0.003016003281149425,
+   -0.05269240242589024,
+   0.041520151678434196,
+   0.535
+  ],
+  "ensemble_minus_chartis_proxy": [
+   0.08896882842656953,
+   0.02208482249863436,
+   0.16327344813340552,
+   0.003
+  ]
+ },
+ "lr_full_brier": 0.004523526048837672,
+ "lr_full_calib_slope": 0.5742120526778047,
+ "lr_full_calib_intercept": -2.0299983443039977,
+ "lr_full_mean_pred": 0.005054262328456378,
+ "gb_full_brier": 0.004613183351755604,
+ "gb_full_calib_slope": 0.769531397391392,
+ "gb_full_calib_intercept": -1.5734347827963961,
+ "gb_full_mean_pred": 0.007423046907492869,
+ "ensemble_brier": 0.004471311426766201,
+ "ensemble_calib_slope": 0.7797244964834583,
+ "ensemble_calib_intercept": -1.3441847759760248,
+ "ensemble_mean_pred": 0.0062386546179746235,
+ "base_rate_brier": 0.004245534629607841,
+ "posthoc_compact_test_auc_C01": 0.8444716406463879,
+ "candidate_lr_test_auc_range": [
+  0.7985642185951435,
+  0.8232067756062151
+ ],
+ "random_split_auc_lr_full": 0.8037902452354034,
+ "random_rows_split_auc_lr_full": 0.9100110067760465,
+ "distress2_rate_test": 0.2472376994994806,
+ "distress2_rows_test": 10589,
+ "top_shap": [
+  "total_margin_exphe",
+  "occupancy",
+  "log_npr",
+  "opex_growth",
+  "own_forprofit",
+  "debt_ratio",
+  "equity_ratio",
+  "total_margin_exphe_l1"
+ ],
+ "share_cah_beds_median_closing": 25.0,
+ "leak_check_positives_with_report_after_event": 0
+}

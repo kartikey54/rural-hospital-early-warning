@@ -1,0 +1,40 @@
+{
+ "rule": "highest pooled AUC over validation origins 2014-2016 (fit on origins <= V-2); ties within 0.003 go to the simpler option",
+ "development_origins": [
+  2011,
+  2016
+ ],
+ "development_rows": 13884,
+ "development_events": 95,
+ "validation_events": 44,
+ "lr": {
+  "features": "full",
+  "params": {
+   "C": 1.0
+  },
+  "val_auc": 0.855132559302846
+ },
+ "gb": {
+  "features": "full",
+  "params": {
+   "depth": 2,
+   "n": 100
+  },
+  "val_auc": 0.7988705473501302
+ },
+ "fdi_proxy": {
+  "features": "fdi_proxy",
+  "params": {
+   "C": 0.1
+  },
+  "val_auc": 0.846671537266672
+ },
+ "chartis_proxy": {
+  "features": "chartis_proxy",
+  "params": {
+   "C": 0.3
+  },
+  "val_auc": 0.7813429692230734
+ },
+ "sha256": "8df68f0da01da70a24700e64074735b6a1688fb1b2ad449c531d165259df1f00"
+}
